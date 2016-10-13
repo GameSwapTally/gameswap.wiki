@@ -3,3 +3,5 @@ The team met at Dirac Science Library at approximately 7:00PM on October 3 2016 
 * Erik and Cristian: Android mobile app via Java
 * Xing and Robert: Front end of web app, HTML, CSS, and/or javascript
 * Wes and Nick: backend/database
+
+Wednesday, Oct.12: Robert and Xing worked on the project and uploaded the files.  
