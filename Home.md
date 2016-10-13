@@ -4,4 +4,6 @@ The team met at Dirac Science Library at approximately 7:00PM on October 3 2016 
 * Xing and Robert: Front end of web app, HTML, CSS, and/or javascript
 * Wes and Nick: backend/database
 
+Monday, Oct.10: The team met at Dirac Library from 19:00 to 21:30 to discuss project designs.  
+
 Wednesday, Oct.12: Robert and Xing worked on the project and uploaded the files.  They finished the following pages: contact, log in, sign up, about, and browse.  
