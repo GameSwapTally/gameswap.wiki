@@ -4,6 +4,8 @@ The team met at Dirac Science Library at approximately 7:00PM on October 3 2016 
 * Xing and Robert: Front end of web app, HTML, CSS, and/or javascript
 * Wes and Nick: backend/database
 
-Monday, Oct.10: The team met at Dirac Library from 19:00 to 21:30 to discuss project designs.  
+Monday, Oct.10: The team met at Dirac Library from 19:00 to 21:30 to discuss project designs. Also, since Erik David is no longer part of the team, the Android mobile app has been scrapped for iteration 1 and Cristian has been moved to PHP/backend/database connection.
 
 Wednesday, Oct.12: Robert and Xing worked on the project and uploaded the files.  They finished the following pages: contact, log in, sign up, about, and browse.  
+
+Friday, Oct.14: While development of the web interface is underway, Garrett and Cristian have been researching how to maintain user login information in as session via PHP sessions and cookies.  Mike is experienced with using PHP as a link between web apps and databases, so the backend connection part is currently his main focus.
