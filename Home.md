@@ -9,6 +9,7 @@ Monday, Oct.10: The team met at Dirac Library from 19:00 to 21:30 to discuss pro
 Wednesday, Oct.12: Robert and Xing worked on the project and uploaded the files.  They finished the following pages: contact, log in, sign up, about, and browse.  
 
 Friday, Oct.14: While development of the web interface is underway, Garrett and Cristian have been researching how to maintain user login information in as session via PHP sessions and cookies.  Mike is experienced with using PHP as a link between web apps and databases, so the backend connection part is currently his main focus.
+
 12:30 - 6:00 : Wes and Nick met up to set up the database and finalize relations for the first iteration. They also researched domain names and the possibility of reserving one for 2 years. Lastly they set up queries for the PHP team to use so that the database can be interpreted on the website.
 
 Sunday, Oct. 16: Cristian has been researching PHP unit testing.
