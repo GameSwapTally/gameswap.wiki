@@ -12,4 +12,4 @@ Friday, Oct.14: While development of the web interface is underway, Garrett and 
 
 12:30 - 6:00 : Wes and Nick met up to set up the database and finalize relations for the first iteration. They also researched domain names and the possibility of reserving one for 2 years. Lastly they set up queries for the PHP team to use so that the database can be interpreted on the website.
 
-Sunday, Oct. 16: Cristian has been researching PHP unit testing.
+Sunday, Oct. 16: Cristian has been researching PHP unit testing. Mike began updating Xing's HTML code with PHP code.
