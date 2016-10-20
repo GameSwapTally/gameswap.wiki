@@ -16,4 +16,4 @@ Sunday, Oct. 16: Cristian has been researching PHP unit testing. Mike began upda
 
 Monday, Oct. 17: The team met at Dirac Library to all work on the project together.  Significant breakthroughs were made in the website design as well as PHP to access the database.
 
-Wednesday, Oct. 19: Garrett and Mike completed the PHP code, which entailed completing the login page logic, keeping user data in cookies/php sessions, and displaying on the browse page when a user is logged into the site.
+Wednesday, Oct. 19: Garrett and Mike completed the PHP code, which entailed completing the login page logic, keeping user data in cookies/php sessions, and displaying on the browse page when a user is logged into the site.  Xing and Robert worked on automated unit testing for HTML using HTMLUNIT for three pages: Index, LogIn, and SignUp.  Understanding how unit testing works using Java proved to be a challenge but they managed it and worked out the solution.  
