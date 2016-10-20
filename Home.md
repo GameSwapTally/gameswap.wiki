@@ -13,3 +13,7 @@ Friday, Oct.14: While development of the web interface is underway, Garrett and 
 12:30 - 6:00 : Wes and Nick met up to set up the database and finalize relations for the first iteration. They also researched domain names and the possibility of reserving one for 2 years. Lastly they set up queries for the PHP team to use so that the database can be interpreted on the website.
 
 Sunday, Oct. 16: Cristian has been researching PHP unit testing. Mike began updating Xing's HTML code with PHP code.
+
+Monday, Oct. 17: The team met at Dirac Library to all work on the project together.  Significant breakthroughs were made in the website design as well as PHP to access the database.
+
+Wednesday, Oct. 19: Garrett and Mike completed the PHP code, which entailed completing the login page logic, keeping user data in cookies/php sessions, and displaying on the browse page when a user is logged into the site.
