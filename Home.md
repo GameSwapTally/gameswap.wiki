@@ -19,3 +19,5 @@ Monday, Oct. 17: The team met at Dirac Library to all work on the project togeth
 Wednesday, Oct. 19: Garrett and Mike completed the PHP code, which entailed completing the login page logic, keeping user data in cookies/php sessions, and displaying on the browse page when a user is logged into the site.  Xing and Robert worked on automated unit testing for HTML using HTMLUNIT for three pages: Index, LogIn, and SignUp.  Understanding how unit testing works using Java proved to be a challenge but they managed it and worked out the solution. 
 
 Friday, Oct. 21: Xing has been researching RWD (Responsive Web Design) and mobile web, and Javascript.   
+
+Monday, Nov. 7:  The team met in Dirac Science Library to discuss various aspects of the project.  A new design and more functionality for the browse page, and implementation of a basic Android app is underway.  Additionally, small tweaks were made to the website design.  The login/signup pages are being reworked to be more robust and logout and password reset scripts are being implemented.
