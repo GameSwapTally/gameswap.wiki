@@ -21,3 +21,5 @@ Wednesday, Oct. 19: Garrett and Mike completed the PHP code, which entailed comp
 Friday, Oct. 21: Xing has been researching RWD (Responsive Web Design) and mobile web, and Javascript.   
 
 Monday, Nov. 7:  The team met in Dirac Science Library to discuss various aspects of the project.  A new design and more functionality for the browse page, and implementation of a basic Android app is underway.  Additionally, small tweaks were made to the website design.  The login/signup pages are being reworked to be more robust and logout and password reset scripts are being implemented.
+
+Wednesday, Nov. 9:  Most of the team met up in Dirac to put together materials for milestone 4.
