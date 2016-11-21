@@ -23,3 +23,5 @@ Friday, Oct. 21: Xing has been researching RWD (Responsive Web Design) and mobil
 Monday, Nov. 7:  The team met in Dirac Science Library to discuss various aspects of the project.  A new design and more functionality for the browse page, and implementation of a basic Android app is underway.  Additionally, small tweaks were made to the website design.  The login/signup pages are being reworked to be more robust and logout and password reset scripts are being implemented.
 
 Wednesday, Nov. 9:  Most of the team met up in Dirac to put together materials for milestone 4.
+
+Monday, Nov. 21: Team met up in Dirac to discuss milestone 5, milestone 6, presentation, and project SRS.  For milestone 5 we discussed graphic design, remaining user stories, and any necessary changes to the existing pages.  For presentation we discussed what to include and template choice.  For project SRS we discussed what to include and separate the workload.  
