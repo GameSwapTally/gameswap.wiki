@@ -24,4 +24,6 @@ Monday, Nov. 7:  The team met in Dirac Science Library to discuss various aspect
 
 Wednesday, Nov. 9:  Most of the team met up in Dirac to put together materials for milestone 4.
 
-Monday, Nov. 21: Team met up in Dirac to discuss milestone 5, milestone 6, presentation, and project SRS.  For milestone 5 we discussed graphic design, remaining user stories, and any necessary changes to the existing pages.  For presentation we discussed what to include and template choice.  For project SRS we discussed what to include and separate the workload.  
+Monday, Nov. 21: Team met up in Dirac to discuss milestone 5, milestone 6, presentation, and project SRS.  For milestone 5 we discussed graphic design, remaining user stories, and any necessary changes to the existing pages.  For presentation we discussed what to include and template choice.  For project SRS we discussed what to include and separate the workload. 
+
+Friday, Nov. 25 - Sunday Nov. 27:  Development of a posting system where users can advertise games they want to buy/sell/trade is underway.   
