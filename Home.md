@@ -28,4 +28,4 @@ Monday, Nov. 21: Team met up in Dirac to discuss milestone 5, milestone 6, prese
 
 Friday, Nov. 25 - Sunday Nov. 27:  Development of a posting system where users can advertise games they want to buy/sell/trade is underway.   
 
-Monday, Nov. 28: Development of posting system has been refined, and is functional. The Android app has been refined and has had it's appearance revised and remade, a couple of features have been added such as a shell of the profile view and a shell of the homepage/ opening page.
+Monday, Nov. 28: Development of posting system has been refined, and is functional. The Android app has been refined and has had it's appearance revised and remade, a couple of features have been added such as a shell of the profile view and a shell of the homepage/ opening page. Additionally, graphical glitches in the CSS code of the website were fixed, with preliminary CSS being added to most of the PHP-based pages.
