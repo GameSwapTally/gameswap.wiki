@@ -27,3 +27,5 @@ Wednesday, Nov. 9:  Most of the team met up in Dirac to put together materials f
 Monday, Nov. 21: Team met up in Dirac to discuss milestone 5, milestone 6, presentation, and project SRS.  For milestone 5 we discussed graphic design, remaining user stories, and any necessary changes to the existing pages.  For presentation we discussed what to include and template choice.  For project SRS we discussed what to include and separate the workload. 
 
 Friday, Nov. 25 - Sunday Nov. 27:  Development of a posting system where users can advertise games they want to buy/sell/trade is underway.   
+
+Monday, Nov. 28: Development of posting system has been refined, and is functional. The Android app has been refined and has had it's appearance revised and remade, a couple of features have been added such as a shell of the profile view and a shell of the homepage/ opening page.
